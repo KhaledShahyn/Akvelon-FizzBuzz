@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dodok\\source\\repos\\FizzBuzz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A0570A-BA21-4969-8792-5F5BCA097955}|FizzBuzz.Tests\\FizzBuzz.Tests.csproj|c:\\users\\dodok\\source\\repos\\fizzbuzz\\fizzbuzz.tests\\fizzbuzzdetectortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A0570A-BA21-4969-8792-5F5BCA097955}|FizzBuzz.Tests\\FizzBuzz.Tests.csproj|solutionrelative:fizzbuzz.tests\\fizzbuzzdetectortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DEECE33-1C30-43F2-9B8F-DC2E57D64648}|FizzBuzz\\FizzBuzz.csproj|c:\\users\\dodok\\source\\repos\\fizzbuzz\\fizzbuzz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DEECE33-1C30-43F2-9B8F-DC2E57D64648}|FizzBuzz\\FizzBuzz.csproj|solutionrelative:fizzbuzz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DEECE33-1C30-43F2-9B8F-DC2E57D64648}|FizzBuzz\\FizzBuzz.csproj|c:\\users\\dodok\\source\\repos\\fizzbuzz\\fizzbuzz\\fizzbuzzdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7DEECE33-1C30-43F2-9B8F-DC2E57D64648}|FizzBuzz\\FizzBuzz.csproj|solutionrelative:fizzbuzz\\fizzbuzzdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FizzBuzzDetectorTests.cs",
+              "DocumentMoniker": "C:\\Users\\dodok\\source\\repos\\FizzBuzz\\FizzBuzz.Tests\\FizzBuzzDetectorTests.cs",
+              "RelativeDocumentMoniker": "FizzBuzz.Tests\\FizzBuzzDetectorTests.cs",
+              "ToolTip": "C:\\Users\\dodok\\source\\repos\\FizzBuzz\\FizzBuzz.Tests\\FizzBuzzDetectorTests.cs",
+              "RelativeToolTip": "FizzBuzz.Tests\\FizzBuzzDetectorTests.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAAwAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T20:44:23.15Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FizzBuzzDetector.cs",
+              "DocumentMoniker": "C:\\Users\\dodok\\source\\repos\\FizzBuzz\\FizzBuzz\\FizzBuzzDetector.cs",
+              "RelativeDocumentMoniker": "FizzBuzz\\FizzBuzzDetector.cs",
+              "ToolTip": "C:\\Users\\dodok\\source\\repos\\FizzBuzz\\FizzBuzz\\FizzBuzzDetector.cs",
+              "RelativeToolTip": "FizzBuzz\\FizzBuzzDetector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T20:31:06.783Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dodok\\source\\repos\\FizzBuzz\\FizzBuzz\\Program.cs",
+              "RelativeDocumentMoniker": "FizzBuzz\\Program.cs",
+              "ToolTip": "C:\\Users\\dodok\\source\\repos\\FizzBuzz\\FizzBuzz\\Program.cs",
+              "RelativeToolTip": "FizzBuzz\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T20:27:26.917Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
